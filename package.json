@@ -112,7 +112,7 @@
     "@opentelemetry/core": "^2.12.2",
     "@opentelemetry/instrumentation-http": "^0.223.3",
     "@hey-api/json-schema-ref-parser": {
-      "js-yaml": "^4.3.3"
+      "js-yaml": "^5.6.1"
     }
   },
   "allowScripts": {
