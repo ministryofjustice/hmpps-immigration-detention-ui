@@ -109,6 +109,8 @@
   },
   "overrides": {
     "cross-spawn": "^7.1.2",
+    "@opentelemetry/core": "^2.12.2",
+    "@opentelemetry/instrumentation-http": "^0.223.3",
     "@hey-api/json-schema-ref-parser": {
       "js-yaml": "^4.3.3"
     }
